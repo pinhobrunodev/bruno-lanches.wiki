@@ -36,3 +36,13 @@ Ahhh... caso vc queira acessar a documentação gerada pelo próprio <code>Swagg
 <br>
 
 ### _Swagger Url : https://brunolanches-webservice.herokuapp.com/swagger-ui.html_
+
+<br>
+
+<br>
+
+ #
+      
+<p align="center">Made with <g-emoji class="g-emoji" alias="green_heart" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f49a.png">💚</g-emoji> by Bruno Pinho</p>
+      
+ #
