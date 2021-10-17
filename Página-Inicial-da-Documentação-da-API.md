@@ -16,7 +16,9 @@
 
 <br>
 
-Bom... agora que você já viu as <code>Exceptions</code que podem ocorrer, vamos para a documentação dos Endpoints !! 😉
+Bom... agora que você já viu as <code>Exceptions</code> que podem ocorrer, vamos para a documentação dos Endpoints !! 😉
+
+<br>
 
 | Entidade | Link para Documentação |  
 |----------|------------------------|
