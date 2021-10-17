@@ -1,7 +1,7 @@
 ## Olá , escolha por qual Endpoint deseja verificar a documentação 🙌
 <br>
 
-**Ahhh.... já ia me esquecendo 😅 antes de seguir em frente dá uma olhada na <code>Exceptions</code> que podem ser lançadas ...**
+**Ahhh.... já ia me esquecendo 😅 antes de seguir em frente dá uma olhada nas <code>Exceptions</code> que podem ser lançadas ...**
 
 <br>
 
