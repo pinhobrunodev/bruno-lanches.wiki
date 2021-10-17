@@ -25,7 +25,7 @@ Bom... agora que você já viu as <code>Exceptions</code> que podem ocorrer, vam
 | Product  |https://github.com/pinhobrunodev/bruno-lanches/wiki/Entidade-Product|
 | Client   | Em construção ... 🛠️                        |
 | Driver   | Em construção ... 🛠️                        |
-| Role     | Em construção ... 🛠️                         |
+| Order    | Em construção ... 🛠️                         |
 
 
 <br>
