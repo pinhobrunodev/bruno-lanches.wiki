@@ -1,7 +1,7 @@
 ## Olá , escolha por qual Endpoint deseja verificar a documentação 🙌
 <br>
 
-**Ahhh. antes de seguir em frente dá uma olhada na <code>Exceptions</code> que podem ser lançadas ...**
+**Ahhh.... já ia me esquecendo 😅 antes de seguir em frente dá uma olhada na <code>Exceptions</code> que podem ser lançadas ...**
 
 <br>
 
@@ -15,6 +15,8 @@
 |                                       |                                                                                          |                |   |   |
 
 <br>
+
+Bom... agora que você já viu as <code>Exceptions</code que podem ocorrer, vamos para a documentação dos Endpoints !! 😉
 
 | Entidade | Link para Documentação |  
 |----------|------------------------|
