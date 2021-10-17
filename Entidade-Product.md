@@ -5,6 +5,7 @@ Validações :
 - Campo <code>description</code> **obrigatório**
 - Campo <code>price</code> **obrigatório**
 - Campo <code>price</code> precisa ser positivo e maior que 0 , exemplo : ```9,99```
+- Campo <code>categories</code> precisa ter pelo menos um <code>ID</code> de categoria e é **obrigatório**
 
 ## Endpoints 📍
 
