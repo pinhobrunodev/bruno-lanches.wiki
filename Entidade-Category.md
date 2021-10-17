@@ -26,7 +26,7 @@ Exemplo de entrada  de dados :
 
 https://brunolanches-webservice.herokuapp.com/categories/update/1
 
-Obs : Informe um um <code>id</code> válido na request, caso contrário irá lançar uma Exception.
+Obs : Informe um  <code>id</code> válido na request, caso contrário irá lançar uma Exception.
 
 Exemplo de entrada  de dados : 
 
