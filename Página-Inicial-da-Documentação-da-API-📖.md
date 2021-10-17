@@ -22,7 +22,7 @@ Bom... agora que você já viu as <code>Exceptions</code> que podem ocorrer, vam
 | Entidade | Link para Documentação |  
 |----------|------------------------|
 | Category |https://github.com/pinhobrunodev/bruno-lanches/wiki/Entidade-Category                        |
-| Product  | Em construção ... 🛠️                        |
+| Product  |https://github.com/pinhobrunodev/bruno-lanches/wiki/Entidade-Product|
 | Client   | Em construção ... 🛠️                        |
 | Driver   | Em construção ... 🛠️                        |
 | Role     | Em construção ... 🛠️                         |
