@@ -1,8 +1,24 @@
-Olá , escolha por qual Endpoint deseja verificar a documentação 🙌
+## Olá , escolha por qual Endpoint deseja verificar a documentação 🙌
+<br>
+
+**Ahhh. antes de seguir em frente dá uma olhada na <code>Exceptions</code> que podem ser lançadas ...**
+
+<br>
+
+| Nome da Exception                     | Quando é lançada                                                                         | Código de Erro |   |   |
+|---------------------------------------|------------------------------------------------------------------------------------------|----------------|---|---|
+| ResourceNotFoundException             | É lançada quando algum recurso não foi encontrado.                                       | 404            |   |   |
+| DatabaseException                     | É lançada quando ocorre algum erro de Integridade do Banco de Dados.                     | 400            |   |   |
+| UnprocessableActionException          | É lançada quando algum parâmetro é passado na requisição indo contra a regra de négocio. | 400            |   |   |
+| ValidatingNumberOfCategoriesException | É lançada quando não é informado nenhuma categoria em um Produto.                        | 400            |   |   |
+| MethodArgumentNotValidException       | É lançada quando é capturado algum erro de validação.                                    | 422            |   |   |
+|                                       |                                                                                          |                |   |   |
+
+<br>
 
 | Entidade | Link para Documentação |  
 |----------|------------------------|
-| Category |                        |
+| Category |https://github.com/pinhobrunodev/bruno-lanches/wiki/Entidade-Category                        |
 | Product  |                        |
 | Client   |                        |
 | Driver   |                        |
