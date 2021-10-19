@@ -329,7 +329,7 @@ Exemplo de saída de dados :
 
 ```
 
-### - DELETE ( Removendo um produto específico pelo <code>ID </code>)
+### - DELETE ( Removendo um produto específico pelo <code>ID</code>)
 
 
 https://brunolanches-webservice.herokuapp.com/products/delete/1
